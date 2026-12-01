@@ -17,12 +17,12 @@ I build **autonomous agents** and the **software that puts them to work**. This 
 ## Selected Work
 
 **Agentic Council**  
-AI agents representing Indian states debate national policies and assess regional economic impacts.  
-[Source](https://github.com/Pragadeesh-13/Agentic-Council) &middot; [Demo](https://youtu.be/eq6kSK9gmZo)
+10 AI state delegates debate national policies across 5 structured rounds, with live streaming, regional impact heatmaps, and up to 100 replayable sessions per user. Includes 625 automated tests.<br>
+[Source](https://github.com/Pragadeesh-13/Agentic-Council) &middot; [Live app](https://agentic-council.onrender.com/) &middot; [Demo](https://youtu.be/eq6kSK9gmZo)
 
 **Troy**  
-An autonomous complaint resolution agent built around retrieval, configurable tools, and human approval.  
-[Source](https://github.com/Pragadeesh-13/CRA/tree/feature/troy-llm-autonomy-routing) &middot; [Demo](https://youtu.be/6gxOt9QVqLo)
+AI customer support and operations agent built with LangGraph, MCP, FastAPI, and Next.js. Uses 50 tools across 10 support categories, with human approval, operator takeover, and persistent audit logs. Dual-model routing reduced average turn latency by 31.4% in a local benchmark spanning 12 end-to-end scenarios on an AMD Radeon RX 6700.<br>
+[Source](https://github.com/Pragadeesh-13/Troy) &middot; [Demo](https://github.com/Pragadeesh-13/Troy/blob/master/docs/media/troy-full-execution.mp4)
 
 **Beyond the Barrier**  
 Comparing classical and quantum machine learning for blood-brain barrier permeability prediction.  
