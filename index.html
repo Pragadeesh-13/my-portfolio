@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
   <script src="main.js" defer></script>
 </head>
 <body>
@@ -85,13 +85,33 @@
           </div>
           <div class="project-copy">
             <p class="eyebrow">Multi-agent software factory</p><h3>Machina</h3>
-            <p>Architected a local-first <strong>LangGraph + PostgreSQL control plane</strong> that orchestrates coding, testing, and review agents across isolated <strong>Git worktrees</strong> via a continuous parallel DAG pool.</p>
-            <p>Enforces <strong>zero self-grading</strong> with hidden holdout tests inside <code>network=none</code> Docker sandboxes, <strong>Beyonder</strong> failure triage &amp; anti-slop cleanup, <strong>Fast Mode</strong>, read-only <strong>Ask Mode</strong>, and assertion-backed Playwright PR demos.</p>
-            <p>Backed by <strong>257+ automated tests</strong> and dogfooded to plan, verify, record demos for, and merge real PRs into itself.</p>
+            <p>Architected a local-first <strong>LangGraph + PostgreSQL control plane</strong> that orchestrates coding, testing, and review agents across isolated <strong>Git worktrees</strong> via a continuous parallel dependency pool.</p>
+            <p>Enforces <strong>zero self-grading</strong> with hidden acceptance holdouts inside network-isolated Docker sandboxes, <strong>Beyonder</strong> failure triage &amp; automated anti-slop cleanup, <strong>Fast Mode</strong>, read-only <strong>Ask Mode</strong>, and assertion-backed Playwright PR demos.</p>
+            <p>Cuts structural AI-slop by <strong>88%</strong> (<strong>82%</strong> fewer duplicate clones, <strong>54%</strong> lower peak complexity), hits <strong>100%</strong> hidden Docker pass rate with <strong>3.2&times; more</strong> verified tests, and runs <strong>2.5&times; faster</strong> end-to-end than LLM-driven orchestration.</p>
             <ul class="tags" aria-label="Technologies"><li>Python</li><li>LangGraph</li><li>PostgreSQL</li><li>Docker</li><li>MCP</li><li>Playwright</li><li>Textual</li></ul>
-            <div class="project-actions"><a class="project-link" href="https://github.com/Pragadeesh-13/Machina#demo--interactive-tui-walkthrough" target="_blank" rel="noopener noreferrer" aria-label="View Machina demos on GitHub">View demos <span aria-hidden="true"><svg class="icon-arrow"><use href="#arrow-ne"/></svg></span></a><a class="project-link" href="https://github.com/Pragadeesh-13/Machina#system-architecture" target="_blank" rel="noopener noreferrer" aria-label="Read Machina architecture on GitHub">Architecture <span aria-hidden="true"><svg class="icon-arrow"><use href="#arrow-ne"/></svg></span></a><a class="project-link github-link" href="https://github.com/Pragadeesh-13/Machina" target="_blank" rel="noopener noreferrer" aria-label="View Machina source on GitHub" title="Machina on GitHub"><svg aria-hidden="true"><use href="#github-icon"/></svg></a></div>
+            <div class="project-actions"><a class="project-link" href="https://github.com/Pragadeesh-13/Machina#benchmarks-without-machina-vs-with-machina" target="_blank" rel="noopener noreferrer" aria-label="View Machina benchmarks on GitHub">Benchmarks <span aria-hidden="true"><svg class="icon-arrow"><use href="#arrow-ne"/></svg></span></a><a class="project-link" href="https://github.com/Pragadeesh-13/Machina#demo--interactive-tui-walkthrough" target="_blank" rel="noopener noreferrer" aria-label="View Machina demos on GitHub">View demos <span aria-hidden="true"><svg class="icon-arrow"><use href="#arrow-ne"/></svg></span></a><a class="project-link github-link" href="https://github.com/Pragadeesh-13/Machina" target="_blank" rel="noopener noreferrer" aria-label="View Machina source on GitHub" title="Machina on GitHub"><svg aria-hidden="true"><use href="#github-icon"/></svg></a></div>
           </div>
         </article>
+        <div class="machina-benchmarks" aria-label="Machina benchmark graphs">
+          <div class="benchmarks-header">
+            <p class="eyebrow">Machina &middot; Measured Benchmarks</p>
+            <span>Without Machina vs. With Machina</span>
+          </div>
+          <div class="benchmark-grid">
+            <a class="benchmark-card" href="https://github.com/Pragadeesh-13/Machina#benchmarks-without-machina-vs-with-machina" target="_blank" rel="noopener noreferrer">
+              <img src="assets/bench-slop-vs-scale.png" alt="Code slop vs. feature size: 88% lower structural slop and 82% fewer duplicate clones with Machina" loading="lazy">
+            </a>
+            <a class="benchmark-card" href="https://github.com/Pragadeesh-13/Machina#benchmarks-without-machina-vs-with-machina" target="_blank" rel="noopener noreferrer">
+              <img src="assets/bench-complexity-hygiene.png" alt="Peak complexity vs. feature size: 54% lower peak cyclomatic complexity and 44% lower peak cognitive complexity" loading="lazy">
+            </a>
+            <a class="benchmark-card" href="https://github.com/Pragadeesh-13/Machina#benchmarks-without-machina-vs-with-machina" target="_blank" rel="noopener noreferrer">
+              <img src="assets/bench-test-depth.png" alt="Verified test depth vs. code scale: 3.2x more verified unit tests and 100% hidden Docker pass rate" loading="lazy">
+            </a>
+            <a class="benchmark-card" href="https://github.com/Pragadeesh-13/Machina#benchmarks-without-machina-vs-with-machina" target="_blank" rel="noopener noreferrer">
+              <img src="assets/bench-orchestration-speed.png" alt="Sprint completion time vs. workflow: 2.5x faster deterministic LangGraph orchestration" loading="lazy">
+            </a>
+          </div>
+        </div>
         <div class="project-pair">
           <article class="project">
             <div class="video-preview troy-preview">

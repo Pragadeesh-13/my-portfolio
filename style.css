@@ -78,6 +78,14 @@ h2 { font-size: clamp(34px, 3.6vw, 50px); }
 .project-secondary { margin-top: 28px; grid-template-columns: 1fr 1.2fr; }
 .project-secondary h3 { font-size: 32px; margin-bottom: 12px; }
 .project-secondary .project-visual { height: 100%; }
+.machina-benchmarks { margin-top: 28px; background: var(--paper); padding: 28px 32px 32px; border-top: 1px solid var(--line); }
+.benchmarks-header { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 20px; }
+.benchmarks-header .eyebrow { color: var(--accent); }
+.benchmarks-header span { font: 11px/1.6 var(--mono); color: var(--muted); }
+.benchmark-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.benchmark-card { display: block; overflow: hidden; border: 1px solid var(--line); background: #f8f9fa; transition: border-color .2s, transform .2s; }
+.benchmark-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+.benchmark-card img { display: block; width: 100%; height: auto; }
 .project-visual { padding: 24px 28px; display: flex; flex-direction: column; justify-content: space-between; min-height: 315px; overflow: hidden; }
 .troy-visual { background: #282b27; color: #e4e6d8; min-height: 440px; }
 .visual-topline { padding-bottom: 16px; border-bottom: 1px solid #ffffff26; }
@@ -242,7 +250,7 @@ footer { display: flex; justify-content: space-between; gap: 20px; padding-block
   .system-art { max-width: 400px; justify-self: center; }.system-svg { max-height: 310px; }
   .hero-bottom { gap: 10px; }.hero-bottom a { gap: 10px; }
   .work-section { padding-block: 60px; }.section-heading { display: block; margin-bottom: 30px; }.section-heading .eyebrow { margin-bottom: 14px; }h2 { font-size: clamp(32px, 7vw, 38px); }
-  .featured, .project-pair, .project-secondary { grid-template-columns: 1fr; }.featured .project-copy, .project-copy { padding: 26px; }.troy-visual { min-height: 380px; }.project-pair { gap: 24px; margin-top: 24px; }.project-visual { padding-inline: 22px; }
+  .featured, .project-pair, .project-secondary { grid-template-columns: 1fr; }.benchmark-grid { grid-template-columns: 1fr; }.machina-benchmarks { padding: 22px; }.benchmarks-header { flex-direction: column; align-items: flex-start; gap: 4px; }.featured .project-copy, .project-copy { padding: 26px; }.troy-visual { min-height: 380px; }.project-pair { gap: 24px; margin-top: 24px; }.project-visual { padding-inline: 22px; }
   .benchmark-row strong { font-size: 40px; }.benchmark { padding-inline: 0; gap: 24px; }.project-copy h3 { font-size: 28px; }.featured h3 { font-size: 42px; }
   .experience-section, .toolkit { padding-block: 60px; }.experience-row { grid-template-columns: 1fr; gap: 20px; padding-block: 30px; }.experience-meta { flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }.experience-meta span { margin-top: 0; }.site-preview { margin-top: 12px; flex: 0 0 100%; aspect-ratio: 16 / 10; min-height: 0; }.experience-index { display: none; }.experience-detail h3 { font-size: 25px; }.research-stats { gap: 24px; }.research-stats strong { font-size: 28px; }.research-stats span { font-size: 12px; }
   .education-section { padding-block: 24px 40px; }.education-summary { grid-template-columns: 1fr 1fr; gap: 28px; }.education-institution { grid-column: 1 / -1; }.education-stat { padding-left: 18px; }.education-stat strong { font-size: 32px; }.education-stat p { font-size: 12px; }.coursework { grid-template-columns: 1fr; gap: 12px; margin-top: 28px; }
