@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
   <script src="main.js" defer></script>
 </head>
 <body>
@@ -77,19 +77,19 @@
       <div class="wrap">
         <div class="section-heading"><div><h2 id="work-title">Selected <span class="serif">projects.</span></h2></div></div>
         <article class="project featured">
-          <div class="video-preview">
-            <a class="preview-watch" href="https://youtu.be/eq6kSK9gmZo" target="_blank" rel="noopener noreferrer" aria-label="Watch the full Agentic Council demo on YouTube">
-              <video data-preview="assets/council-preview.mp4" poster="assets/council-poster.jpg" width="960" height="496" muted loop playsinline preload="none" aria-hidden="true"></video>
-              <span class="preview-caption">Watch full demo <svg class="icon-arrow" aria-hidden="true"><use href="#arrow-ne"/></svg></span>
+          <div class="video-preview machina-preview">
+            <a class="preview-watch" href="https://github.com/Pragadeesh-13/Machina#demo--interactive-tui-walkthrough" target="_blank" rel="noopener noreferrer" aria-label="View Machina walkthrough demos on GitHub">
+              <video data-preview="assets/machina-preview.mp4" poster="assets/machina-poster.jpg" width="960" height="540" muted loop playsinline preload="none" aria-hidden="true"></video>
+              <span class="preview-caption">View walkthrough <svg class="icon-arrow" aria-hidden="true"><use href="#arrow-ne"/></svg></span>
             </a>
           </div>
           <div class="project-copy">
-            <p class="eyebrow">Multi-agent simulation</p><h3>Agentic Council</h3>
-            <p>Architected a <strong>LangGraph supervisor&ndash;subgraph deliberation engine</strong> where a moderator directs debate phases via native tool calls, dispatching isolated state personas in parallel with bounded concurrency and phase gates.</p>
-            <p>Built a <strong>hybrid RAG knowledge layer</strong> over structured state dossiers using <strong>ChromaDB</strong> with dense embeddings and TF-IDF lexical fallback for state-filtered delegate retrieval and cross-state moderator panel selection.</p>
-            <p>Built <strong>closed-world and policy-depth eval harnesses</strong>, lifting deliberation quality by <strong>~36% over baseline</strong> on local models; backed by a <strong>provider-agnostic LLM layer</strong> with encrypted per-session credential isolation.</p>
-            <ul class="tags" aria-label="Technologies"><li>Python</li><li>LangGraph</li><li>FastAPI</li><li>ChromaDB</li><li>RAG</li></ul>
-            <div class="project-actions"><a class="project-link" href="https://agentic-council.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Try Agentic Council live">Try live app <span aria-hidden="true"><svg class="icon-arrow"><use href="#arrow-ne"/></svg></span></a><a class="project-link" href="https://youtu.be/eq6kSK9gmZo" target="_blank" rel="noopener noreferrer" aria-label="Watch Agentic Council demo on YouTube">Watch demo <span aria-hidden="true"><svg class="icon-arrow"><use href="#arrow-ne"/></svg></span></a><a class="project-link github-link" href="https://github.com/Pragadeesh-13/Agentic-Council" target="_blank" rel="noopener noreferrer" aria-label="View Agentic Council source on GitHub" title="Agentic Council on GitHub"><svg aria-hidden="true"><use href="#github-icon"/></svg></a></div>
+            <p class="eyebrow">Multi-agent software factory</p><h3>Machina</h3>
+            <p>Architected a local-first <strong>LangGraph + PostgreSQL control plane</strong> that orchestrates coding, testing, and review agents across isolated <strong>Git worktrees</strong> via a continuous parallel DAG pool.</p>
+            <p>Enforces <strong>zero self-grading</strong> with hidden holdout tests inside <code>network=none</code> Docker sandboxes, <strong>Beyonder</strong> failure triage &amp; anti-slop cleanup, <strong>Fast Mode</strong>, read-only <strong>Ask Mode</strong>, and assertion-backed Playwright PR demos.</p>
+            <p>Backed by <strong>257+ automated tests</strong> and dogfooded to plan, verify, record demos for, and merge real PRs into itself.</p>
+            <ul class="tags" aria-label="Technologies"><li>Python</li><li>LangGraph</li><li>PostgreSQL</li><li>Docker</li><li>MCP</li><li>Playwright</li><li>Textual</li></ul>
+            <div class="project-actions"><a class="project-link" href="https://github.com/Pragadeesh-13/Machina#demo--interactive-tui-walkthrough" target="_blank" rel="noopener noreferrer" aria-label="View Machina demos on GitHub">View demos <span aria-hidden="true"><svg class="icon-arrow"><use href="#arrow-ne"/></svg></span></a><a class="project-link" href="https://github.com/Pragadeesh-13/Machina#system-architecture" target="_blank" rel="noopener noreferrer" aria-label="Read Machina architecture on GitHub">Architecture <span aria-hidden="true"><svg class="icon-arrow"><use href="#arrow-ne"/></svg></span></a><a class="project-link github-link" href="https://github.com/Pragadeesh-13/Machina" target="_blank" rel="noopener noreferrer" aria-label="View Machina source on GitHub" title="Machina on GitHub"><svg aria-hidden="true"><use href="#github-icon"/></svg></a></div>
           </div>
         </article>
         <div class="project-pair">
@@ -110,10 +110,26 @@
             </div>
           </article>
           <article class="project">
-            <div class="project-visual quantum-visual" aria-hidden="true"><div class="visual-topline"><span>QUANTUM / CLASSICAL BENCHMARK</span><span>03</span></div><div class="benchmark"><div class="benchmark-row"><span>CLASSICAL SVM</span><strong>76.67<small>%</small></strong><div class="benchmark-track"><i style="--score:76.67%"></i></div></div><div class="benchmark-row"><span>4-QUBIT QSVC</span><strong>73.33<small>%</small></strong><div class="benchmark-track"><i style="--score:73.33%"></i></div></div></div><div class="visual-bottomline">Different approaches. Measured outcomes.</div></div>
-            <div class="project-copy"><p class="eyebrow">Machine learning / Quantum</p><h3>Beyond the barrier</h3><p class="project-subtitle">Blood-brain barrier permeability prediction</p><p>Compared <strong>Linear SVM and 4-qubit QSVC</strong> using molecular descriptors, L1 feature selection, and PCA.</p><p>ROC-AUC: <strong>0.818 classical</strong> vs. <strong>0.751 quantum</strong>. Exported OpenQASM circuits and tested on IBM quantum hardware.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>Scikit-learn</li><li>Qiskit</li></ul><a class="project-link github-link" href="https://github.com/Pragadeesh-13/Quantum" target="_blank" rel="noopener noreferrer" aria-label="View blood-brain barrier project source on GitHub" title="Blood-brain barrier project on GitHub"><svg aria-hidden="true"><use href="#github-icon"/></svg></a></div>
+            <div class="video-preview council-preview">
+              <a class="preview-watch" href="https://youtu.be/eq6kSK9gmZo" target="_blank" rel="noopener noreferrer" aria-label="Watch the full Agentic Council demo on YouTube">
+                <video data-preview="assets/council-preview.mp4" poster="assets/council-poster.jpg" width="960" height="496" muted loop playsinline preload="none" aria-hidden="true"></video>
+                <span class="preview-caption">Watch full demo <svg class="icon-arrow" aria-hidden="true"><use href="#arrow-ne"/></svg></span>
+              </a>
+            </div>
+            <div class="project-copy">
+              <p class="eyebrow">Multi-agent simulation</p><h3>Agentic Council</h3><p class="project-subtitle">Federal policy deliberation simulator</p>
+              <p>Architected a <strong>LangGraph supervisor&ndash;subgraph deliberation engine</strong> where a moderator directs debate phases via native tool calls, dispatching isolated state personas in parallel with bounded concurrency and phase gates.</p>
+              <p>Built a <strong>hybrid RAG knowledge layer</strong> over structured state dossiers using <strong>ChromaDB</strong> with dense embeddings and TF-IDF lexical fallback for state-filtered delegate retrieval and cross-state moderator panel selection.</p>
+              <p>Built <strong>closed-world and policy-depth eval harnesses</strong>, lifting deliberation quality by <strong>~36% over baseline</strong> on local models; backed by a <strong>provider-agnostic LLM layer</strong> with encrypted per-session credential isolation.</p>
+              <ul class="tags" aria-label="Technologies"><li>Python</li><li>LangGraph</li><li>FastAPI</li><li>ChromaDB</li><li>RAG</li></ul>
+              <div class="project-actions"><a class="project-link" href="https://agentic-council.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Try Agentic Council live">Try live app <span aria-hidden="true"><svg class="icon-arrow"><use href="#arrow-ne"/></svg></span></a><a class="project-link" href="https://youtu.be/eq6kSK9gmZo" target="_blank" rel="noopener noreferrer" aria-label="Watch Agentic Council demo on YouTube">Watch demo <span aria-hidden="true"><svg class="icon-arrow"><use href="#arrow-ne"/></svg></span></a><a class="project-link github-link" href="https://github.com/Pragadeesh-13/Agentic-Council" target="_blank" rel="noopener noreferrer" aria-label="View Agentic Council source on GitHub" title="Agentic Council on GitHub"><svg aria-hidden="true"><use href="#github-icon"/></svg></a></div>
+            </div>
           </article>
         </div>
+        <article class="project featured project-secondary">
+          <div class="project-visual quantum-visual" aria-hidden="true"><div class="visual-topline"><span>QUANTUM / CLASSICAL BENCHMARK</span><span>04</span></div><div class="benchmark"><div class="benchmark-row"><span>CLASSICAL SVM</span><strong>76.67<small>%</small></strong><div class="benchmark-track"><i style="--score:76.67%"></i></div></div><div class="benchmark-row"><span>4-QUBIT QSVC</span><strong>73.33<small>%</small></strong><div class="benchmark-track"><i style="--score:73.33%"></i></div></div></div><div class="visual-bottomline">Different approaches. Measured outcomes.</div></div>
+          <div class="project-copy"><p class="eyebrow">Machine learning / Quantum</p><h3>Beyond the barrier</h3><p class="project-subtitle">Blood-brain barrier permeability prediction</p><p>Compared <strong>Linear SVM and 4-qubit QSVC</strong> using molecular descriptors, L1 feature selection, and PCA.</p><p>ROC-AUC: <strong>0.818 classical</strong> vs. <strong>0.751 quantum</strong>. Exported OpenQASM circuits and tested on IBM quantum hardware.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>Scikit-learn</li><li>Qiskit</li></ul><a class="project-link github-link" href="https://github.com/Pragadeesh-13/Quantum" target="_blank" rel="noopener noreferrer" aria-label="View blood-brain barrier project source on GitHub" title="Blood-brain barrier project on GitHub"><svg aria-hidden="true"><use href="#github-icon"/></svg></a></div>
+        </article>
       </div>
     </section>
 
@@ -128,7 +144,7 @@
       <div class="achievement"><div class="achievement-rank">TOP <strong>10</strong><span>OUT OF 150 TEAMS</span></div><div><p class="eyebrow">Codezilla / Inter-college hackathon</p><h3>Smart Cattle Advisor</h3><p>Built a <strong>ResNet50 breed classifier</strong> with approximately <strong>90% demo accuracy</strong> for a multilingual advisor using Gemini and MCP.</p></div><span class="achievement-mark" aria-hidden="true"><svg class="icon-asterisk"><use href="#asterisk-icon"/></svg></span></div>
     </div></section>
 
-    <section class="toolkit wrap" id="skills" aria-labelledby="skills-title"><div class="section-heading"><div><h2 id="skills-title">Technical <span class="serif">toolkit.</span></h2></div></div><dl class="skill-list"><div><dt><span>01</span> Languages</dt><dd>Python, JavaScript, Java, C, C++, SQL, HTML, CSS</dd></div><div><dt><span>02</span> AI engineering</dt><dd>Agentic AI, Multi-Agent Systems, LLMs, MCP, RAG, Tool Routing, LLM Evaluation</dd></div><div><dt><span>03</span> Backend &amp; frameworks</dt><dd>FastAPI, LangGraph, Node.js, REST APIs</dd></div><div><dt><span>04</span> Data &amp; infra</dt><dd>PostgreSQL, ChromaDB, Docker, Docker Compose, Git, Vercel, Render</dd></div><div><dt><span>05</span> Tools</dt><dd>Pytest, Postman, T3 Code, Claude Code, Codex, LM Studio</dd></div></dl></section>
+    <section class="toolkit wrap" id="skills" aria-labelledby="skills-title"><div class="section-heading"><div><h2 id="skills-title">Technical <span class="serif">toolkit.</span></h2></div></div><dl class="skill-list"><div><dt><span>01</span> Languages</dt><dd>Python, JavaScript, Java, C, C++, SQL, HTML, CSS</dd></div><div><dt><span>02</span> AI engineering</dt><dd>Agentic AI, Multi-Agent Systems, LLMs, MCP, RAG, Tool Routing, LLM Evaluation</dd></div><div><dt><span>03</span> Backend &amp; frameworks</dt><dd>FastAPI, LangGraph, Node.js, REST APIs</dd></div><div><dt><span>04</span> Data &amp; infra</dt><dd>PostgreSQL, ChromaDB, Docker, Docker Compose, Git, Vercel, Render</dd></div><div><dt><span>05</span> Tools</dt><dd>Playwright, Pytest, Textual, Postman, T3 Code, Claude Code, Codex, LM Studio</dd></div></dl></section>
 
     <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="wrap"><p class="eyebrow">Contact</p><div class="contact-heading"><h2 id="contact-title">Let's <span class="serif">connect.</span></h2><a class="contact-arrow" href="mailto:tpragadeeshkumar@gmail.com" aria-label="Email Pragadeesh Kumar"><svg class="icon-arrow" aria-hidden="true"><use href="#arrow-ne"/></svg></a></div><div class="contact-bottom"><div class="email-group"><a class="email-link" href="mailto:tpragadeeshkumar@gmail.com">tpragadeeshkumar@gmail.com</a><button id="copy-email" class="copy-email-btn" type="button" aria-label="Copy email address" title="Copy email address"><svg aria-hidden="true"><use href="#copy-icon"/></svg></button></div><div class="social-links"><a href="https://github.com/pragadeesh-13" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon-arrow" aria-hidden="true"><use href="#arrow-ne"/></svg></a><a href="https://www.linkedin.com/in/pragadeesh-kumar-dev/" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="icon-arrow" aria-hidden="true"><use href="#arrow-ne"/></svg></a></div></div><p class="copy-status" role="status" id="copy-status"></p><footer><p>&copy; <span id="year">2026</span> Pragadeesh Kumar</p><a class="back-to-top" href="#home">Back to top <span aria-hidden="true"><svg class="icon-arrow"><use href="#arrow-up"/></svg></span></a></footer></div></section>
   </main>
