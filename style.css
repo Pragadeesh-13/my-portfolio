@@ -158,13 +158,13 @@ h2 .serif { color: var(--accent); }
 .experience-section { padding-block: 100px; }
 .experience-row { display: grid; grid-template-columns: 1fr 2.1fr 40px; gap: 40px; padding: 40px 0; border-top: 1px solid var(--line); }
 .experience-meta { font: 12px/1.7 var(--mono); display: flex; flex-direction: column; }
-.experience-meta span { color: var(--muted); display: block; margin-top: 5px; }
+.experience-meta > span { color: var(--muted); display: block; margin-top: 5px; }
 .site-preview { position: relative; aspect-ratio: 4 / 3; width: 100%; margin-top: 24px; overflow: hidden; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
 .site-preview-frame { display: block; width: 400%; height: 400%; border: 0; transform: scale(0.25); transform-origin: top left; pointer-events: none; }
 .site-preview:hover { border-color: var(--muted); }
-.site-preview .preview-caption { position: absolute; inset: auto 10px 10px auto; display: inline-flex; align-items: center; justify-content: center; padding: 0; background: transparent; border: 0; backdrop-filter: none; }
-.site-preview .preview-caption .arrow-badge { width: 30px; height: 30px; background: #ffffff; color: #0b0b0a; border-radius: 9999px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35); transition: transform .2s ease, background .2s ease; }
-.site-preview .preview-caption .arrow-badge .icon-arrow { width: 15px; height: 15px; }
+.site-preview .preview-caption { position: absolute; inset: auto 10px 10px auto; display: inline-flex; align-items: center; justify-content: center; margin: 0; padding: 0; line-height: 0; background: transparent; border: 0; backdrop-filter: none; }
+.site-preview .preview-caption .arrow-badge { display: inline-flex; align-items: center; justify-content: center; margin: 0; padding: 0; line-height: 0; width: 30px; height: 30px; background: #ffffff; color: #0b0b0a; border-radius: 9999px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35); transition: transform .2s ease, background .2s ease; }
+.site-preview .preview-caption .arrow-badge .icon-arrow { display: block; width: 15px; height: 15px; margin: 0; }
 .site-preview:hover .preview-caption .arrow-badge { transform: translateX(2px); background: var(--accent); }
 .hf-preview { background: #141411; }
 .hf-card { display: flex; flex-direction: column; justify-content: space-between; height: 100%; padding: 18px 18px 46px; }
@@ -272,7 +272,7 @@ footer { display: flex; justify-content: space-between; gap: 20px; padding-block
   .work-section { padding-block: 60px; }.section-heading { display: block; margin-bottom: 30px; }.section-heading .eyebrow { margin-bottom: 14px; }h2 { font-size: clamp(32px, 7vw, 38px); }
   .featured, .project-pair, .project-secondary { grid-template-columns: 1fr; }.benchmark-grid { grid-template-columns: 1fr; }.machina-benchmarks { padding: 22px; }.benchmarks-header { flex-direction: column; align-items: flex-start; gap: 4px; }.featured .project-copy, .project-copy { padding: 26px; }.troy-visual { min-height: 380px; }.project-pair { gap: 24px; margin-top: 24px; }.project-visual { padding-inline: 22px; }
   .benchmark-row strong { font-size: 40px; }.benchmark { padding-inline: 0; gap: 24px; }.project-copy h3 { font-size: 28px; }.featured h3 { font-size: 42px; }
-  .experience-section, .toolkit { padding-block: 60px; }.experience-row { grid-template-columns: 1fr; gap: 20px; padding-block: 30px; }.experience-meta { flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }.experience-meta span { margin-top: 0; }.site-preview { margin-top: 12px; flex: 0 0 100%; aspect-ratio: 16 / 10; min-height: 0; }.experience-index { display: none; }.experience-detail h3 { font-size: 25px; }.research-stats { gap: 24px; }.research-stats strong { font-size: 28px; }.research-stats span { font-size: 12px; }
+  .experience-section, .toolkit { padding-block: 60px; }.experience-row { grid-template-columns: 1fr; gap: 20px; padding-block: 30px; }.experience-meta { flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }.experience-meta > span { margin-top: 0; }.site-preview { margin-top: 12px; flex: 0 0 100%; aspect-ratio: 16 / 10; min-height: 0; }.experience-index { display: none; }.experience-detail h3 { font-size: 25px; }.research-stats { gap: 24px; }.research-stats strong { font-size: 28px; }.research-stats span { font-size: 12px; }
   .education-section { padding-block: 24px 40px; }.education-summary { grid-template-columns: 1fr 1fr; gap: 28px; }.education-institution { grid-column: 1 / -1; }.education-stat { padding-left: 18px; }.education-stat strong { font-size: 32px; }.education-stat p { font-size: 12px; }.coursework { grid-template-columns: 1fr; gap: 12px; margin-top: 28px; }
   .achievement-section { padding-block: 48px; }.achievement { grid-template-columns: 1fr; padding: 26px; gap: 24px; }.achievement-rank { border-right: 0; border-bottom: 1px solid #0b0b0a33; padding-bottom: 22px; }.achievement-rank strong { display: inline; font-size: 54px; margin-left: 8px; }.achievement-rank span { margin-top: 8px; }.achievement h3 { font-size: 24px; }
   .skill-list > div { grid-template-columns: 1fr; gap: 10px; padding-block: 20px; }.skill-list dd { padding-left: 40px; }.skill-list dt span { margin-right: 20px; }
