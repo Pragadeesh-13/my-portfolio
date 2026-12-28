@@ -2,7 +2,8 @@
   'use strict';
 
   document.documentElement.classList.add('js');
-  document.getElementById('year').textContent = new Date().getFullYear();
+  const yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
 
   const toggle = document.querySelector('.menu-toggle');
   const navigation = document.getElementById('navigation');
