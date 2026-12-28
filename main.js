@@ -50,18 +50,14 @@
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const previews = [...document.querySelectorAll('video[data-preview]')].map(video => ({
     video,
-    link: video.closest('.preview-watch'),
     visible: false,
-    hovered: false,
-    focused: false,
     failed: false,
   }));
 
   function syncPreview(preview) {
     const { video } = preview;
     const limitAutoplay = reducedMotion.matches || navigator.connection?.saveData;
-    const shouldPlay = preview.visible && !document.hidden && !preview.hovered
-      && !preview.focused && !preview.failed && !limitAutoplay;
+    const shouldPlay = preview.visible && !document.hidden && !preview.failed && !limitAutoplay;
     if (!shouldPlay) {
       video.pause();
       return;
@@ -86,23 +82,6 @@
         preview.failed = true;
         preview.video.removeAttribute('src');
         preview.video.load();
-      });
-      preview.link.addEventListener('pointerenter', event => {
-        if (event.pointerType !== 'mouse') return;
-        preview.hovered = true;
-        syncPreview(preview);
-      });
-      preview.link.addEventListener('pointerleave', () => {
-        preview.hovered = false;
-        syncPreview(preview);
-      });
-      preview.link.addEventListener('focus', () => {
-        preview.focused = true;
-        syncPreview(preview);
-      });
-      preview.link.addEventListener('blur', () => {
-        preview.focused = false;
-        syncPreview(preview);
       });
       previewObserver.observe(preview.video);
     });
