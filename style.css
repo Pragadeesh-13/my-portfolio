@@ -59,8 +59,8 @@ h1 .serif { color: var(--accent); }
 .arrow-badge { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 26px; height: 26px; background: #ffffff; color: #0b0b0a; border-radius: 9999px; transition: transform .2s ease; }
 .arrow-badge .icon-arrow { width: 14px; height: 14px; display: block; vertical-align: middle; }
 .button:hover .arrow-badge, .project-link:hover .arrow-badge, .text-link:hover .arrow-badge { transform: translateX(2px); }
-.hero-memoji { margin: 0; max-width: 400px; width: 100%; justify-self: end; }
-.hero-memoji img { display: block; width: 100%; height: auto; user-select: none; -webkit-user-drag: none; }
+.hero-memoji { position: relative; margin: 0; max-width: 400px; width: 100%; justify-self: end; }
+.hero-memoji img { display: block; width: 100%; height: auto; user-select: none; -webkit-user-drag: none; transition: opacity .25s ease; }
 .art-label, .visual-topline, .visual-bottomline { display: flex; justify-content: space-between; gap: 10px; font: 600 13px/1.6 var(--heading); letter-spacing: 0.01em; }
 .hero-bottom { justify-content: flex-end; border-top: 1px solid var(--line); padding: 20px 0 24px; color: var(--muted); font: 12px/1.6 var(--mono); }
 .hero-bottom a { display: flex; gap: 26px; }
@@ -94,9 +94,14 @@ h2 .serif { color: var(--accent); }
 .benchmarks-header .eyebrow { color: var(--accent); }
 .benchmarks-header span { font: 500 13px/1.6 var(--font); color: var(--muted); }
 .benchmark-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-.benchmark-card { display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: #f8f9fa; transition: border-color .2s, transform .2s; }
+.benchmark-card { position: relative; display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: #f8f9fa; transition: border-color .2s, transform .2s; }
 .benchmark-card:hover { border-color: var(--accent); transform: translateY(-2px); }
-.benchmark-card img { display: block; width: 100%; height: auto; }
+.benchmark-card img { display: block; width: 100%; height: auto; transition: opacity .25s ease; }
+.is-loading img { opacity: 0; }
+.benchmark-card.is-loading { min-height: 200px; }
+.is-loading::after { content: ''; position: absolute; top: 50%; left: 50%; width: 28px; height: 28px; margin: -14px 0 0 -14px; border-radius: 50%; border: 2.5px solid rgba(245, 242, 230, 0.16); border-top-color: var(--accent); animation: img-spin .75s linear infinite; pointer-events: none; }
+.benchmark-card.is-loading::after { border-color: rgba(11, 11, 10, 0.12); border-top-color: #0b0b0a; }
+@keyframes img-spin { to { transform: rotate(360deg); } }
 .project-visual { padding: 24px 28px; display: flex; flex-direction: column; justify-content: space-between; min-height: 315px; overflow: hidden; border-radius: 12px; }
 .troy-visual { background: #282b27; color: #e4e6d8; min-height: 440px; }
 .visual-topline { padding-bottom: 16px; border-bottom: 1px solid #ffffff26; }
@@ -266,4 +271,4 @@ footer { display: flex; justify-content: space-between; gap: 20px; padding-block
   .skill-list > div { grid-template-columns: 1fr; gap: 10px; padding-block: 20px; }
   .contact-section { padding-top: 48px; }.contact-heading { align-items: flex-end; gap: 10px; padding-bottom: 32px; }.contact-heading h2 { font-size: clamp(32px, 7.7vw, 52px); }.contact-arrow { width: 48px; height: 48px; font-size: 29px; }.contact-bottom { gap: 18px; }.email-link { font-size: 17px; }.social-links { flex-wrap: wrap; gap: 24px; }footer { margin-top: 24px; flex-wrap: wrap; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; }.back-to-top:hover .arrow-badge, .back-to-top:focus-visible .arrow-badge, .back-to-top:hover span, .back-to-top:focus-visible span { animation: none; }.button:hover .arrow-badge, .project-link:hover .arrow-badge, .text-link:hover .arrow-badge, .site-preview:hover .preview-caption .arrow-badge { transform: none; }*, *::before, *::after { transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; }.back-to-top:hover .arrow-badge, .back-to-top:focus-visible .arrow-badge, .back-to-top:hover span, .back-to-top:focus-visible span, .is-loading::after { animation: none; }.button:hover .arrow-badge, .project-link:hover .arrow-badge, .text-link:hover .arrow-badge, .site-preview:hover .preview-caption .arrow-badge { transform: none; }*, *::before, *::after { transition: none !important; } }

@@ -89,6 +89,15 @@
     reducedMotion.addEventListener('change', () => previews.forEach(syncPreview));
   }
 
+  document.querySelectorAll('.hero-memoji img, .benchmark-card img').forEach(img => {
+    const container = img.parentElement;
+    if (!container || img.complete) return;
+    container.classList.add('is-loading');
+    const done = () => container.classList.remove('is-loading');
+    img.addEventListener('load', done, { once: true });
+    img.addEventListener('error', done, { once: true });
+  });
+
   document.getElementById('copy-email').addEventListener('click', async () => {
     const status = document.getElementById('copy-status');
     try {
